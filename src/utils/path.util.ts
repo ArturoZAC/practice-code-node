@@ -44,5 +44,3 @@ console.log("Usando path realtive: ", path.relative(from, to));
 
 const info = path.parse("src/utils/archivo.txt");
 console.log("Usando path parse: ", info);
-
-//* Re
